@@ -1,0 +1,55 @@
+Pehla sawaal.
+
+CPU का कौन सा भाग गणना करता है?
+
+A. ALU
+B. CU
+C. RAM
+D. ROM
+
+Sahi jawab hai ALU.
+
+Dusra sawaal.
+
+PDF का पूरा नाम क्या है?
+
+A. Portable Document Format
+B. Public Document File
+C. Print Data Format
+D. Personal Document Format
+
+Sahi jawab hai Portable Document Format.
+
+Tisra sawaal.
+
+Ctrl + P का उपयोग?
+
+A. Paste
+B. Print
+C. Program
+D. Page
+
+Sahi jawab hai Print.
+
+Chautha sawaal.
+
+MS Word में नया Document बनाने का Shortcut?
+
+A. Ctrl+N
+B. Ctrl+O
+C. Ctrl+S
+D. Ctrl+P
+
+Sahi jawab hai Ctrl+N.
+
+Panchvan sawaal.
+
+WWW का पूरा नाम क्या है?
+
+A. World Wide Web
+B. Web Wide World
+C. World Web Wide
+D. Wide Web World
+
+Sahi jawab hai World Wide Web.
+

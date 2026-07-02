@@ -1,0 +1,23 @@
+# Google Secrets
+client_secret.json
+scripts/client_secret.json
+scripts/token.json
+scripts/*.json
+
+# Service Account
+scripts/tribal-*.json
+
+# Generated Files
+output/
+temp/
+
+# Audio
+scripts/quiz_voice.mp3
+
+# Python
+__pycache__/
+*.pyc
+
+# Windows
+Thumbs.db
+.DS_Store

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+
+<style>
+
+body{
+    margin:0;
+    width:900px;
+    height:1600px;
+    overflow:hidden;
+    font-family:'Noto Sans Devanagari',sans-serif;
+}
+
+.container{
+    width:900px;
+    height:1600px;
+    position:relative;
+}
+
+.bg{
+    position:absolute;
+    top:0;
+    left:0;
+    width:900px;
+    height:1600px;
+}
+
+.question{
+    position:absolute;
+
+    top:420px;
+    left:80px;
+    right:80px;
+
+    width:740px;
+    height:220px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    font-size:50px;
+    font-weight:900;
+    line-height:1.5em;
+
+    color:#ac0808;
+
+    padding:10px;
+    box-sizing:border-box;
+}
+
+.option{
+    position:absolute;
+
+    left:80px;
+
+    width:620px;
+    height:90px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    font-size:48px;
+    font-weight:800;
+
+    color:#610808;
+
+    box-sizing:border-box;
+
+    overflow:hidden;
+    word-break:break-word;
+    padding-left:20px;
+    padding-right:20px;
+}
+
+.a{ top:860px; }
+.b{ top:985px; }
+.c{ top:1120px; }
+.d{ top:1255px; }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<img class="bg" src="../../templates/template.png">
+
+<div class="question">{{QUESTION}}</div>
+
+<div class="option a">{{A}}</div>
+<div class="option b">{{B}}</div>
+<div class="option c">{{C}}</div>
+<div class="option d">{{D}}</div>
+
+</div>
+
+</body>
+</html>
